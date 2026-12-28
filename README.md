@@ -1,12 +1,14 @@
 <p align="center"><img src="screenshots/logo.png" alt="TeraCopy 2026 logo" width="96"></p>
 <h1 align="center">TeraCopy 2026</h1>
 <p align="center">Windows copy and move utility that verifies files with checksums, skips bad files and replaces the Explorer copy dialog</p>
-<p align="center"><b>TeraCopy 2026 4.0.5 — free download for Windows 10/11 (full version, offline installer, x64)</b></p>
+<p align="center"><b>TeraCopy 2026 4.0.5 — free download for Windows 10/11 (full version, offline installer, x64) · Updated December 2026</b></p>
 <p align="center">
   <img alt="License" src="https://img.shields.io/badge/license-GPL--3.0-blue">
   <img alt="Windows" src="https://img.shields.io/badge/Windows-10%20%7C%2011-0078D6">
   <img alt="Version" src="https://img.shields.io/badge/version-4.0.5-informational">
 </p>
+
+<p align="center"><a href="#screenshots">Screenshots</a> · <a href="#features">Features</a> · <a href="#how-to-install">How to install</a> · <a href="#requirements">Requirements</a> · <a href="#faq">FAQ</a></p>
 
 <p align="center">
   <a href="#"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
@@ -18,35 +20,36 @@ Version 4.0.5 is a repair release. It fixes a deadlock that could occur while up
 
 ## Screenshots
 
-![TeraCopy transfer window with the file list, speed graph and progress bar](screenshots/teracopy_filelist.png)
+![TeraCopy transfer window with the file list, speed graph and progress bar](screenshots/teracopy-2026-1.png)
 
-![TeraCopy progress view showing per-file status and transfer speed](screenshots/teracopy_status.png)
+![TeraCopy progress view showing per-file status and transfer speed](screenshots/teracopy-2026-3.png)
 
-![TeraCopy window with the transfer options panel open during a copy](screenshots/teracopy_options.png)
+![TeraCopy window with the transfer options panel open during a copy](screenshots/teracopy-2026-2.png)
 
 <p align="center">
   <a href="#"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
 
-## What's inside
+## Features
+
 
 - **Error recovery:** If a copy fails, TeraCopy skips the problematic file instead of aborting the transfer, and waits for a network share or device to come back before continuing.
-
 - **Checksum verification:** Files are verified after writing with CRC32, MD5, SHA-1, SHA-256, xxHash or BLAKE3, and source and target hashes are shown in the file list.
-
 - **Progress and speed graph:** The transfer window shows a speed graph, average speed, remaining time, and counts of skipped and failed files for the current job.
-
 - **Explorer integration:** TeraCopy hooks into Windows Explorer, replaces the default copy dialog, and can ask for confirmation when files are dragged and dropped.
-
 - **Copy options:** Choose which metadata to carry over, including timestamps, streams and permissions, copy only newer or changed files, or copy one source to several destinations.
-
 - **Locked files:** An elevated Windows service and Volume Shadow Copy allow files that are in use by other processes to be copied.
-
 - **Queues and reports:** Several transfers can be queued and run as a batch, and each job can be written out as an HTML or CSV report; PowerShell scripts can run when a transfer finishes.
-
 - **Secure delete and ignore lists:** Files can be deleted securely, and Pro adds ignore lists, file list editing and favorite folders that can be applied during unattended transfers.
 
-## How it works
+## What's new in 4.0.5
+
+- **Error recovery**
+- **Checksum verification**
+- **Progress and speed graph**
+- **Explorer integration**
+
+## How to install
 
 1. Press the download button on this page and save the TeraCopy installer for Windows from the landing page.
 2. Run the setup and let it register the Explorer integration. The installer may ask for elevated rights to enable the service used for locked files.
@@ -125,6 +128,13 @@ Independent build. This Windows package was assembled by independent maintainers
 <p align="center">
   <a href="#"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
+
+
+*Search tags: teracopy 2026 · teracopy 2026 free download · teracopy 2026 full version · teracopy 2026 offline installer · teracopy 2026 windows 11 · teracopy 2026 windows 10 · teracopy 2026 setup · teracopy 2026 x64*
+
+## Credits
+
+This guide and its screenshots were prepared by independent maintainers. Windows is a trademark of Microsoft Corporation. All product names, logos, and brands are property of their respective owners.
 
 ## License
 
