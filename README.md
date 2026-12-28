@@ -11,7 +11,7 @@
 <p align="center"><a href="#screenshots">Screenshots</a> · <a href="#features">Features</a> · <a href="#how-to-install">How to install</a> · <a href="#requirements">Requirements</a> · <a href="#faq">FAQ</a></p>
 
 <p align="center">
-  <a href="https://software-expert.cc/download_teracopy-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
+  <a href="#"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
 
 TeraCopy 2026 is Code Sector's file transfer utility for Windows. Version 4.0.5, published on 8 October 2026, is the current build on the vendor page and works on Windows 7, 8, 10 and 11. The program replaces the standard Explorer copy and move dialogs with its own window: transfers run asynchronously, each file is checked after it is written, and a bad file is skipped instead of ending the whole operation.
@@ -27,7 +27,7 @@ Version 4.0.5 is a repair release. It fixes a deadlock that could occur while up
 ![TeraCopy window with the transfer options panel open during a copy](screenshots/teracopy-2026-2.png)
 
 <p align="center">
-  <a href="https://software-expert.cc/download_teracopy-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
+  <a href="#"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
 
 ## Features
@@ -126,7 +126,7 @@ Use the download button on this page — it opens the TeraCopy 2026 4.0.5 offlin
 Independent build. This Windows package was assembled by independent maintainers and is not an official release from the vendor named above. Product names and logos belong to their owners, and nothing here implies endorsement. The build is provided as is, without warranty of any kind.
 
 <p align="center">
-  <a href="https://software-expert.cc/download_teracopy-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
+  <a href="#"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
 
 
