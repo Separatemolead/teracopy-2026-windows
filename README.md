@@ -1,6 +1,7 @@
 <p align="center"><img src="screenshots/logo.png" alt="TeraCopy 2026 logo" width="96"></p>
 <h1 align="center">TeraCopy 2026</h1>
 <p align="center">Windows copy and move utility that verifies files with checksums, skips bad files and replaces the Explorer copy dialog</p>
+<p align="center"><b>TeraCopy 2026 4.0.5 — free download for Windows 10/11 (full version, offline installer, x64)</b></p>
 <p align="center">
   <img alt="License" src="https://img.shields.io/badge/license-GPL--3.0-blue">
   <img alt="Windows" src="https://img.shields.io/badge/Windows-10%20%7C%2011-0078D6">
@@ -108,6 +109,14 @@ Yes. Each file is checked after writing when a checksum type is selected in Pref
 Yes. With administrator rights it uses an elevated Windows service and Volume Shadow Copy to copy locked files without closing the program holding them.
 
 </details>
+
+<details>
+<summary>Where can I download TeraCopy 2026 for Windows 11/10?</summary>
+
+Use the download button on this page — it opens the TeraCopy 2026 4.0.5 offline installer guide for Windows 10/11 (x64) with system requirements, screenshots and FAQ. Keywords: teracopy 2026 free download, teracopy 2026 download for Windows.
+
+</details>
+
 
 ## Notes
 
