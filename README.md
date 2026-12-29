@@ -32,7 +32,6 @@ Version 4.0.5 is a repair release. It fixes a deadlock that could occur while up
 
 ## Features
 
-
 - **Error recovery:** If a copy fails, TeraCopy skips the problematic file instead of aborting the transfer, and waits for a network share or device to come back before continuing.
 - **Checksum verification:** Files are verified after writing with CRC32, MD5, SHA-1, SHA-256, xxHash or BLAKE3, and source and target hashes are shown in the file list.
 - **Progress and speed graph:** The transfer window shows a speed graph, average speed, remaining time, and counts of skipped and failed files for the current job.
@@ -120,7 +119,6 @@ Use the download button on this page — it opens the TeraCopy 2026 4.0.5 offlin
 
 </details>
 
-
 ## Notes
 
 Independent build. This Windows package was assembled by independent maintainers and is not an official release from the vendor named above. Product names and logos belong to their owners, and nothing here implies endorsement. The build is provided as is, without warranty of any kind.
@@ -128,9 +126,6 @@ Independent build. This Windows package was assembled by independent maintainers
 <p align="center">
   <a href="https://software-expert.cc/download_teracopy-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
-
-
-*Search tags: teracopy 2026 · teracopy 2026 free download · teracopy 2026 full version · teracopy 2026 offline installer · teracopy 2026 windows 11 · teracopy 2026 windows 10 · teracopy 2026 setup · teracopy 2026 x64*
 
 ## Credits
 
